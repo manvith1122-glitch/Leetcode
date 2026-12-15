@@ -29,6 +29,8 @@ public:
                 return true;
             }
         }
-        return sumnum(root->left,targetSum,sum) || sumnum(root->right,targetSum,sum);
+        bool lefttree=sumnum(root->left,targetSum,sum);
+        bool rightree=sumnum(root->right,targetSum,sum);
+        return lefttree || rightree;
     }
 };
