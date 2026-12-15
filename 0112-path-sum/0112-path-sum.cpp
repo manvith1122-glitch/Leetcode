@@ -16,7 +16,8 @@ public:
             return false ;
         }
         int sum=0;
-        return sumnum(root,targetSum,sum);;
+        bool ans=sumnum(root,targetSum,sum);
+        return ans;
     }
     bool sumnum(TreeNode* root, int targetSum,int sum){
        if(root==NULL){
