@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/manvith1122-glitch/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/manvith1122-glitch/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0165-compare-version-numbers](https://github.com/manvith1122-glitch/Leetcode/tree/master/0165-compare-version-numbers) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/manvith1122-glitch/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/manvith1122-glitch/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/manvith1122-glitch/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/manvith1122-glitch/Leetcode/tree/master/0075-sort-colors) |
+| [0165-compare-version-numbers](https://github.com/manvith1122-glitch/Leetcode/tree/master/0165-compare-version-numbers) |
 ## Recursion
 |  |
 | ------- |
