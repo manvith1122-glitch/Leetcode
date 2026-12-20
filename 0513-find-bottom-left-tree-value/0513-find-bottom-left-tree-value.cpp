@@ -22,11 +22,11 @@ public:
          if(root==NULL){
             return;
          }
+         left(root->left,n,level+1,maxlevel);
+         left(root->right,n,level+1,maxlevel);
          if(level>maxlevel){
             maxlevel=level;
             n=root->val;
          }
-         left(root->left,n,level+1,maxlevel);
-         left(root->right,n,level+1,maxlevel);
     }
 };
