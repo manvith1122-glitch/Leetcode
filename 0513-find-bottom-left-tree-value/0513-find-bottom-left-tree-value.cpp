@@ -12,21 +12,22 @@
 class Solution {
 public:
     int findBottomLeftValue(TreeNode* root) {
-        int n=root->val;
-        int level=0;
-        int maxlevel=0;
-        left(root,n,level,maxlevel);
-        return n;
+        int left;
+        queue<TreeNode*> q;
+        q.push(root);
+        while(!q.empty()){
+            TreeNode* node=q.front();
+            left=node->val;
+            q.pop();
+            if(node->right!=NULL){
+                q.push(node->right);
+            }
+            if(node->left!=NULL){
+                q.push(node->left);
+
+            }
+        }
+        return left;
     }
-    void left(TreeNode* root,int &n,int level,int &maxlevel){
-         if(root==NULL){
-            return;
-         }
-         left(root->left,n,level+1,maxlevel);
-         left(root->right,n,level+1,maxlevel);
-         if(level>maxlevel){
-            maxlevel=level;
-            n=root->val;
-         }
-    }
+    
 };
