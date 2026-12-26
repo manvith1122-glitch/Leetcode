@@ -21,7 +21,7 @@ public:
        while(!q.empty()){
           int n=q.size();
           vector<int> ans;
-         for(int i=q.size();i>0;i--){
+         for(int i=0;i<n;i++){
                 TreeNode* node=q.front();
                 q.pop();
                 if(node->left!=nullptr) q.push(node->left);
