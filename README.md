@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/manvith1122-glitch/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0165-compare-version-numbers](https://github.com/manvith1122-glitch/Leetcode/tree/master/0165-compare-version-numbers) |
 | [0389-find-the-difference](https://github.com/manvith1122-glitch/Leetcode/tree/master/0389-find-the-difference) |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/manvith1122-glitch/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/manvith1122-glitch/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/manvith1122-glitch/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/manvith1122-glitch/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/manvith1122-glitch/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/manvith1122-glitch/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manvith1122-glitch/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/manvith1122-glitch/Leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/manvith1122-glitch/Leetcode/tree/master/0389-find-the-difference) |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/manvith1122-glitch/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manvith1122-glitch/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/manvith1122-glitch/Leetcode/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/manvith1122-glitch/Leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
